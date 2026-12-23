@@ -1,0 +1,39 @@
+name: Maritime incident feed
+
+on:
+  schedule:
+    - cron: "17 21 * * *"   # 매일 06:17 KST
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "maritime-cve/collect.py"
+      - "maritime-cve/seed.py"
+      - ".github/workflows/maritime-incidents.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: maritime-incidents
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect
+        env:
+          SHOW_CLAIM_NAMES: "false"   # true로 바꾸면 유출 사이트 주장 항목에 조직 이름을 표시
+        run: python3 maritime-cve/collect.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add maritime-cve/incidents.json
+          git diff --cached --quiet && echo "no change" && exit 0
+          git commit -m "Update maritime incident feed"
+          git pull --rebase --autostash
+          git push
