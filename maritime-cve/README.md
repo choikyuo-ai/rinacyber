@@ -5,7 +5,7 @@
 | 파일 | 내용 |
 |---|---|
 | `incidents.json` | 사고 목록. 대시보드가 읽는 파일 |
-| `collect.py` | 수집기. 공개 RSS와 ransomware.live 무료 API에서 해양 관련 항목만 고릅니다 |
+| `collect.py` | 수집기. 해운·보안 매체의 공개 RSS와 ransomware.live 무료 API에서 해양 관련 사고만 고릅니다 |
 | `seed.py` | 공개 보도로 확인한 초기 사고 목록 |
 
 - `.github/workflows/maritime-incidents.yml`이 매일 06:17(KST)에 수집기를 실행하고, 바뀐 내용이 있으면 `incidents.json`을 커밋합니다. Actions 탭에서 직접 실행할 수도 있습니다.

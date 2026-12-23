@@ -20,7 +20,6 @@ MAX_ITEMS = 400
 FEEDS = [
     ("gCaptain", "https://gcaptain.com/feed/", "maritime"),
     ("Splash247", "https://splash247.com/feed/", "maritime"),
-    ("Safety4Sea", "https://safety4sea.com/feed/", "maritime"),
     ("Marine Insight", "https://www.marineinsight.com/feed/", "maritime"),
     ("The Maritime Executive", "https://maritime-executive.com/articles.rss", "maritime"),
     ("Hellenic Shipping News", "https://www.hellenicshippingnews.com/feed/", "maritime"),
@@ -45,7 +44,7 @@ MARITIME = re.compile(r"\bports?\b(?! (?:scan|forward|number|\d))|\bseaport|term
 # 유출 사이트 항목은 이름을 가리므로 오탐을 눈으로 걸러낼 수 없다. 더 엄격한 조건을 쓴다
 MARITIME_STRICT = re.compile(r"maritime|\bmarine\b|shipyard|shipbuild|\bvessels?\b|\btankers?\b|\bferr(?:y|ies)\b|cruise (?:line|ship)|port authority|\bseaport|container terminal|shipping (?:line|company|agency|group)|ship (?:management|owner|operator|repair)|shipowner|ocean freight|sea freight|offshore (?:drilling|vessel|support|energy|oil)|\bnaval\b|dredg", re.I)
 # 제목만으로는 사고가 아닌 글(보고서, 의견, 규정 해설)을 덜어 낸다
-NOT_INCIDENT = re.compile(r"\b(?:webinar|whitepaper|white paper|guide|guidelines|how to|opinion|podcast|interview|conference|survey|report finds|report:|outlook|checklist|training|course|appoints|launches|partnership|type approval|awarded)\b", re.I)
+NOT_INCIDENT = re.compile(r"\b(?:webinar|whitepaper|white paper|guide|guidelines|how to|opinion|podcast|interview|conference|survey|report finds|report:|reports? (?:says|shows|warns)|outlook|checklist|training|course|appoints|launches|partnership|type approval|awarded|surges?|soars?|trebles?|triples?|doubles?|identifies|risks?|potential|vulnerabilit(?:y|ies)|warning|lessons?|trends?|explained|what (?:we|you)|why|how)\b", re.I)
 INCIDENT_HINT = re.compile(r"attack|hit by|hits|breach|ransomware|hacked|hackers|disrupt|outage|offline|force majeure|spoof|jamm|leak|stolen|incident|investigat|claims", re.I)
 
 TYPES = [("ransomware", r"ransomware|extortion|lockbit|akira|qilin|play gang"), ("gnss", r"spoof|jamm|gnss|gps"), ("ddos", r"ddos|denial.of.service"),
@@ -182,6 +181,8 @@ def main():
             s = dict(s); s.setdefault("products", []); s.setdefault("origin", "seed")
             s["source"] = urllib.parse.urlparse(s["url"]).netloc.replace("www.", "")
             items[s["id"]] = s
+    # 필터를 고친 뒤에는 예전에 들어온 보고서·해설 글도 다시 걸러 낸다
+    items = {k: v for k, v in items.items() if not (v.get("origin") == "rss" and NOT_INCIDENT.search(v.get("title", "")))}
     before = len(items)
     ok, failed = [], []
     for name, url, kind in ([] if os.environ.get("SEED_ONLY") else FEEDS):
