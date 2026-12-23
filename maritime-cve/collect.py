@@ -4,7 +4,7 @@
 공개 RSS와 ransomware.live 무료 API에서 해양 관련 항목만 골라 incidents.json에 누적한다.
 표준 라이브러리만 쓴다. 저장하는 것은 날짜, 제목, 분류, 원문 링크뿐이며 기사 본문은 저장하지 않는다.
 """
-import hashlib, json, os, re, sys, time, urllib.parse, urllib.request
+import gzip, hashlib, json, os, re, sys, time, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
@@ -29,6 +29,13 @@ FEEDS = [
     ("SecurityWeek", "https://www.securityweek.com/feed/", "cyber"),
     ("The Record", "https://therecord.media/feed", "cyber"),
     ("Industrial Cyber", "https://industrialcyber.co/feed/", "cyber"),
+    # 워드프레스 검색 피드: 최신 글 목록보다 과거까지 거슬러 올라간다
+    ("gCaptain (search)", "https://gcaptain.com/?s=cyber&feed=rss2", "maritime"),
+    ("Splash247 (search)", "https://splash247.com/?s=cyber&feed=rss2", "maritime"),
+    ("Marine Insight (search)", "https://www.marineinsight.com/?s=cyber+attack&feed=rss2", "maritime"),
+    ("Hellenic Shipping News (search)", "https://www.hellenicshippingnews.com/?s=cyber+attack&feed=rss2", "maritime"),
+    ("SecurityWeek (search)", "https://www.securityweek.com/?s=maritime&feed=rss2", "cyber"),
+    ("Industrial Cyber (search)", "https://industrialcyber.co/?s=maritime&feed=rss2", "cyber"),
 ]
 RW_API = "https://api.ransomware.live/v2"
 RW_KEYWORDS = ["shipping", "maritime", "marine", "shipyard", "port authority", "ferry", "offshore", "tanker"]
@@ -57,7 +64,10 @@ def now():
 def get(url, timeout=30):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json, application/rss+xml, application/xml, text/xml, */*"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read()
+        data = r.read()
+    if data[:2] == b"\x1f\x8b":
+        data = gzip.decompress(data)
+    return data
 
 
 def first(patterns, text, default):
@@ -86,12 +96,13 @@ def text_of(fields, *names):
 
 
 def from_rss(name, url, kind):
-    root = ET.fromstring(get(url))
-    out = []
+    root = ET.fromstring(get(url).lstrip(b"\xef\xbb\xbf \r\n\t"))
+    out, seen_items = [], 0
     for it in root.iter():
         tag = it.tag.split("}")[-1]
         if tag not in ("item", "entry"):
             continue
+        seen_items += 1
         f = {c.tag.split("}")[-1]: c for c in it}
         title = strip_tags(text_of(f, "title"))
         link = ""
@@ -117,8 +128,8 @@ def from_rss(name, url, kind):
             id="rss-" + hashlib.sha1(link.split("?")[0].encode()).hexdigest()[:14],
             date=dt.astimezone(timezone.utc).strftime("%Y-%m-%d"), place="", country="",
             target=first(TARGETS, title, "company"), type=first(TYPES, hay, "attack"), status="reported",
-            title=title[:220], summary="", url=link, source=name, origin="rss", products=products(hay)))
-    return out
+            title=title[:220], summary="", url=link, source=name.replace(" (search)", ""), origin="rss", products=products(hay)))
+    return out, seen_items
 
 
 def from_ransomware_live():
@@ -175,8 +186,8 @@ def main():
     ok, failed = [], []
     for name, url, kind in ([] if os.environ.get("SEED_ONLY") else FEEDS):
         try:
-            got = from_rss(name, url, kind)
-            ok.append(dict(name=name, matched=len(got)))
+            got, n_items = from_rss(name, url, kind)
+            ok.append(dict(name=name, items=n_items, matched=len(got)))
             for g in got:
                 items.setdefault(g["id"], g)
         except Exception as e:
