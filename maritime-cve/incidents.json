@@ -1,46 +1,86 @@
 {
- "updated": "2026-12-23T00:14:03Z",
- "count": 153,
+ "updated": "2026-12-23T00:17:16Z",
+ "count": 165,
  "sources_ok": [
   {
    "name": "gCaptain",
+   "items": 12,
    "matched": 0
   },
   {
    "name": "Splash247",
+   "items": 10,
    "matched": 0
   },
   {
    "name": "Marine Insight",
+   "items": 15,
    "matched": 0
   },
   {
    "name": "The Maritime Executive",
+   "items": 90,
    "matched": 0
   },
   {
    "name": "Hellenic Shipping News",
+   "items": 20,
    "matched": 0
   },
   {
    "name": "Seatrade Maritime",
+   "items": 50,
    "matched": 0
   },
   {
    "name": "BleepingComputer",
+   "items": 15,
    "matched": 0
   },
   {
    "name": "SecurityWeek",
+   "items": 10,
    "matched": 0
   },
   {
    "name": "The Record",
+   "items": 5,
    "matched": 0
   },
   {
    "name": "Industrial Cyber",
+   "items": 9,
    "matched": 0
+  },
+  {
+   "name": "gCaptain (search)",
+   "items": 12,
+   "matched": 3
+  },
+  {
+   "name": "Splash247 (search)",
+   "items": 10,
+   "matched": 2
+  },
+  {
+   "name": "Marine Insight (search)",
+   "items": 15,
+   "matched": 3
+  },
+  {
+   "name": "Hellenic Shipping News (search)",
+   "items": 20,
+   "matched": 3
+  },
+  {
+   "name": "SecurityWeek (search)",
+   "items": 10,
+   "matched": 4
+  },
+  {
+   "name": "Industrial Cyber (search)",
+   "items": 9,
+   "matched": 1
   },
   {
    "name": "ransomware.live",
@@ -87,6 +127,22 @@
    "origin": "ransomware.live",
    "products": [],
    "added": "2026-12-23T00:14:03Z"
+  },
+  {
+   "id": "rss-fb846f33c6dc45",
+   "date": "2026-12-21",
+   "place": "",
+   "country": "",
+   "target": "port",
+   "type": "suspected",
+   "status": "reported",
+   "title": "Investigation into cyber incident at the Port of Rotterdam Authority completed",
+   "summary": "",
+   "url": "https://www.hellenicshippingnews.com/investigation-into-cyber-incident-at-the-port-of-rotterdam-authority-completed/",
+   "source": "Hellenic Shipping News",
+   "origin": "rss",
+   "products": [],
+   "added": "2026-12-23T00:17:16Z"
   },
   {
    "id": "rw-a1291ca25135e0",
@@ -140,6 +196,22 @@
    "added": "2026-12-23T00:14:03Z"
   },
   {
+   "id": "rss-4f71745ff65ade",
+   "date": "2026-12-15",
+   "place": "",
+   "country": "",
+   "target": "company",
+   "type": "attack",
+   "status": "reported",
+   "title": "Cyberattacks on Maritime Infrastructure and the Potential for Cascading Effects",
+   "summary": "",
+   "url": "https://www.hellenicshippingnews.com/cyberattacks-on-maritime-infrastructure-and-the-potential-for-cascading-effects/",
+   "source": "Hellenic Shipping News",
+   "origin": "rss",
+   "products": [],
+   "added": "2026-12-23T00:17:16Z"
+  },
+  {
    "id": "rw-25b57f0d8455ea",
    "date": "2026-12-11",
    "place": "NO",
@@ -174,6 +246,22 @@
    "added": "2026-12-23T00:14:03Z"
   },
   {
+   "id": "rss-6084a599a13fa4",
+   "date": "2026-12-09",
+   "place": "",
+   "country": "",
+   "target": "company",
+   "type": "ransomware",
+   "status": "reported",
+   "title": "CYTUR identifies growing ransomware risks, exposed satellite systems, network segmentation gaps across maritime",
+   "summary": "",
+   "url": "https://industrialcyber.co/reports/cytur-identifies-growing-ransomware-risks-exposed-satellite-systems-network-segmentation-gaps-across-maritime/",
+   "source": "Industrial Cyber",
+   "origin": "rss",
+   "products": [],
+   "added": "2026-12-23T00:17:16Z"
+  },
+  {
    "id": "rw-2a3049745af8e9",
    "date": "2026-12-08",
    "place": "AU",
@@ -189,6 +277,38 @@
    "origin": "ransomware.live",
    "products": [],
    "added": "2026-12-23T00:14:03Z"
+  },
+  {
+   "id": "rss-690f90e1263136",
+   "date": "2026-12-08",
+   "place": "",
+   "country": "",
+   "target": "port",
+   "type": "ransomware",
+   "status": "reported",
+   "title": "Ransomware Attacks on Shipping Lines, Ports and Shipyards Surge 224% as Threat Reaches Ships at Sea",
+   "summary": "",
+   "url": "https://gcaptain.com/ransomware-attacks-on-shipping-lines-ports-and-shipyards-surge-224-as-threat-reaches-ships-at-sea/",
+   "source": "gCaptain",
+   "origin": "rss",
+   "products": [],
+   "added": "2026-12-23T00:17:16Z"
+  },
+  {
+   "id": "rss-ef85539071a6d1",
+   "date": "2026-12-08",
+   "place": "",
+   "country": "",
+   "target": "company",
+   "type": "ransomware",
+   "status": "reported",
+   "title": "SplashTech latest: Maritime ransomware attacks more than treble",
+   "summary": "",
+   "url": "https://splash247.com/splashtech-latest-maritime-ransomware-attacks-more-than-treble/",
+   "source": "Splash247",
+   "origin": "rss",
+   "products": [],
+   "added": "2026-12-23T00:17:16Z"
   },
   {
    "id": "rw-e9033e761ebfbf",
@@ -348,6 +468,38 @@
    "added": "2026-12-23T00:14:03Z"
   },
   {
+   "id": "rss-ae5dfa5f6365f2",
+   "date": "2026-11-25",
+   "place": "",
+   "country": "",
+   "target": "port",
+   "type": "attack",
+   "status": "reported",
+   "title": "Cyberattacks on US ports and shipping expose trade network vulnerabilities",
+   "summary": "",
+   "url": "https://www.hellenicshippingnews.com/cyberattacks-on-us-ports-and-shipping-expose-trade-network-vulnerabilities/",
+   "source": "Hellenic Shipping News",
+   "origin": "rss",
+   "products": [],
+   "added": "2026-12-23T00:17:16Z"
+  },
+  {
+   "id": "rss-4510835af60f71",
+   "date": "2026-11-24",
+   "place": "",
+   "country": "",
+   "target": "ship",
+   "type": "suspected",
+   "status": "reported",
+   "title": "U.S. Probes Suspected Iranian Cyberattacks on Up to 50 Ships, WSJ Reports",
+   "summary": "",
+   "url": "https://gcaptain.com/u-s-probes-suspected-iranian-cyberattacks-on-up-to-50-ships-wsj-reports/",
+   "source": "gCaptain",
+   "origin": "rss",
+   "products": [],
+   "added": "2026-12-23T00:17:16Z"
+  },
+  {
    "id": "rw-4fffc84372214f",
    "date": "2026-11-23",
    "place": "CN",
@@ -363,6 +515,22 @@
    "origin": "ransomware.live",
    "products": [],
    "added": "2026-12-23T00:14:03Z"
+  },
+  {
+   "id": "rss-a7d58cdac3a36c",
+   "date": "2026-11-23",
+   "place": "",
+   "country": "",
+   "target": "port",
+   "type": "attack",
+   "status": "reported",
+   "title": "US Port Blocks 120 Million Hacking Attempts In A Month As Cyberattacks On American Ports Surge",
+   "summary": "",
+   "url": "https://www.marineinsight.com/us-ports-cyberattacks-120-million-hacking-attempts/?utm_source=rss&utm_medium=rss&utm_campaign=us-ports-cyberattacks-120-million-hacking-attempts",
+   "source": "Marine Insight",
+   "origin": "rss",
+   "products": [],
+   "added": "2026-12-23T00:17:16Z"
   },
   {
    "id": "rw-f031581150f6bb",
@@ -450,6 +618,22 @@
    "added": "2026-12-23T00:14:03Z"
   },
   {
+   "id": "rss-a3b549ed49f9b8",
+   "date": "2026-11-13",
+   "place": "",
+   "country": "",
+   "target": "ship",
+   "type": "attack",
+   "status": "reported",
+   "title": "Maersk’s cyber breach is a warning for every secondhand ship sale",
+   "summary": "",
+   "url": "https://splash247.com/maersks-cyber-breach-is-a-warning-for-every-secondhand-ship-sale/",
+   "source": "Splash247",
+   "origin": "rss",
+   "products": [],
+   "added": "2026-12-23T00:17:16Z"
+  },
+  {
    "id": "rw-290ce40c8d98a3",
    "date": "2026-11-12",
    "place": "NG",
@@ -465,6 +649,22 @@
    "origin": "ransomware.live",
    "products": [],
    "added": "2026-12-23T00:14:03Z"
+  },
+  {
+   "id": "rss-823f0805a2702e",
+   "date": "2026-11-12",
+   "place": "",
+   "country": "",
+   "target": "company",
+   "type": "attack",
+   "status": "reported",
+   "title": "World’s Second-Largest Container Line Maersk Confirms Cybersecurity Incident Involving Data Theft",
+   "summary": "",
+   "url": "https://www.marineinsight.com/worlds-second-largest-container-line-maersk-confirms-cybersecurity-incident-involving-data-theft/?utm_source=rss&utm_medium=rss&utm_campaign=worlds-second-largest-container-line-maersk-confirms-cybersecurity-incident-involving-data-theft",
+   "source": "Marine Insight",
+   "origin": "rss",
+   "products": [],
+   "added": "2026-12-23T00:17:16Z"
   },
   {
    "id": "rw-4105be0f8c6d72",
@@ -960,6 +1160,22 @@
    "added": "2026-12-23T00:14:03Z"
   },
   {
+   "id": "rss-ee2caf3680f322",
+   "date": "2026-10-05",
+   "place": "",
+   "country": "",
+   "target": "ship",
+   "type": "suspected",
+   "status": "reported",
+   "title": "Hackers Breached Propulsion System of US-Bound Oil Tanker",
+   "summary": "",
+   "url": "https://gcaptain.com/hackers-breached-propulsion-system-of-us-bound-oil-tanker/",
+   "source": "gCaptain",
+   "origin": "rss",
+   "products": [],
+   "added": "2026-12-23T00:17:16Z"
+  },
+  {
    "id": "rw-19485093ee4fab",
    "date": "2026-10-03",
    "place": "AE",
@@ -1146,6 +1362,22 @@
    "origin": "ransomware.live",
    "products": [],
    "added": "2026-12-23T00:14:03Z"
+  },
+  {
+   "id": "rss-671042fa4251e0",
+   "date": "2026-09-19",
+   "place": "",
+   "country": "",
+   "target": "ship",
+   "type": "suspected",
+   "status": "reported",
+   "title": "LNG Tanker Carrying US Cargo To Europe Turns Back After Crew Reports Suspected Cyberattack",
+   "summary": "",
+   "url": "https://www.marineinsight.com/lng-tanker-carrying-us-cargo-to-europe-turns-back-after-crew-reports-suspected-cyberattack/?utm_source=rss&utm_medium=rss&utm_campaign=lng-tanker-carrying-us-cargo-to-europe-turns-back-after-crew-reports-suspected-cyberattack",
+   "source": "Marine Insight",
+   "origin": "rss",
+   "products": [],
+   "added": "2026-12-23T00:17:16Z"
   },
   {
    "id": "rw-5c5229966e1c02",
