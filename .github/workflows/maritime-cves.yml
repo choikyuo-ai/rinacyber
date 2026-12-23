@@ -1,0 +1,38 @@
+name: Maritime CVE feed (weekly)
+
+on:
+  schedule:
+    - cron: "23 21 * * 0"   # 매주 월요일 06:23 KST
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "maritime-cve/collect_cves.py"
+      - ".github/workflows/maritime-cves.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: maritime-cves
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect
+        env:
+          NVD_API_KEY: ${{ secrets.NVD_API_KEY }}   # 없어도 동작. 있으면 조회가 빨라짐
+        run: python3 maritime-cve/collect_cves.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add maritime-cve/cves.json
+          git diff --cached --quiet && echo "no change" && exit 0
+          git commit -m "Update maritime CVE feed"
+          git pull --rebase --autostash
+          git push
