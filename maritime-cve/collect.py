@@ -199,7 +199,11 @@ def main():
         if not os.environ.get("SEED_ONLY"):
             ok.append(dict(name="ransomware.live", matched=len(got)))
         for g in got:
-            items.setdefault(g["id"], g)
+            # 주장 항목은 새로 받은 내용으로 바꾼다(이름 표시 설정 반영). 처음 들어온 시각은 유지
+            old = items.get(g["id"])
+            if old and old.get("added"):
+                g["added"] = old["added"]
+            items[g["id"]] = g
     except Exception as e:
         failed.append(dict(name="ransomware.live", error=str(e)[:160]))
 

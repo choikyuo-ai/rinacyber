@@ -26,7 +26,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Collect
         env:
-          SHOW_CLAIM_NAMES: "false"   # true로 바꾸면 유출 사이트 주장 항목에 조직 이름을 표시
+          SHOW_CLAIM_NAMES: "true"    # false로 바꾸면 이름을 가림. true면 유출 사이트 주장 항목에 조직 이름을 표시
         run: python3 maritime-cve/collect.py
       - name: Commit
         run: |
