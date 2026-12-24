@@ -4,7 +4,7 @@
 
 | 파일 | 내용 |
 |---|---|
-| `cves.json` | 취약점 목록 (CVSS, EPSS, KEV 포함). 화면이 주 1회 읽는 파일 |
+| `cves.json` | 취약점 목록 (CVSS, EPSS와 30일 추이, KEV, SSVC, 영향 버전 포함). 화면이 주 1회 읽는 파일 |
 | `collect_cves.py` | 취약점 수집기. NVD API에서 최근 수정분을 키워드로 조회해 해양·선박 문맥이 확인되는 것만 누적합니다 |
 | `incidents.json` | 사고 목록. 화면이 읽는 파일 |
 | `collect.py` | 수집기. 해운·보안 매체의 공개 RSS와 ransomware.live 무료 API에서 해양 관련 사고만 고릅니다 |
