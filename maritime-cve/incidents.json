@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T01:26:03Z",
- "count": 158,
+ "updated": "2026-12-25T01:18:27Z",
+ "count": 157,
  "sources_ok": [
   {
    "name": "gCaptain",
@@ -19,7 +19,7 @@
   },
   {
    "name": "The Maritime Executive",
-   "items": 95,
+   "items": 101,
    "matched": 0
   },
   {
@@ -2602,23 +2602,6 @@
    "title": "FLEETSHIP.COM: listed on a leak site by clop",
    "summary": "",
    "url": "https://www.ransomware.live/id/RkxFRVRTSElQLkNPTUBjbG9w",
-   "source": "ransomware.live",
-   "origin": "ransomware.live",
-   "products": [],
-   "added": "2026-12-23T00:14:03Z"
-  },
-  {
-   "id": "rw-7c53ca0d6200c0",
-   "date": "2025-11-19",
-   "place": "JP",
-   "country": "JP",
-   "target": "company",
-   "type": "ransomware",
-   "status": "claimed",
-   "actor": "qilin",
-   "title": "Marine Foods Express LTD: listed on a leak site by qilin",
-   "summary": "",
-   "url": "https://www.ransomware.live/id/TWFyaW5lIEZvb2RzIEV4cHJlc3MgTFREQHFpbGlu",
    "source": "ransomware.live",
    "origin": "ransomware.live",
    "products": [],
