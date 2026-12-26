@@ -4,6 +4,8 @@
 
 | 파일 | 내용 |
 |---|---|
+| `ai-threat.json` | AI 공격 프레임워크 동향. CISA 공식 탐지 규칙(cisagov/Detection_Rules)과 ThreatDefence 공개 규칙 모음의 메타데이터와 건수. 지표 값(IP, 해시, 도메인)은 담지 않음 |
+| `collect_ai.py` | 위 파일을 만드는 수집기. 매일 06:41 KST 실행 |
 | `cves.json` | 취약점 목록 (CVSS, EPSS와 30일 추이, KEV, SSVC, 영향 버전 포함). 화면이 주 1회 읽는 파일 |
 | `collect_cves.py` | 취약점 수집기. NVD API에서 최근 수정분을 키워드로 조회해 해양·선박 문맥이 확인되는 것만 누적합니다 |
 | `incidents.json` | 사고 목록. 화면이 읽는 파일 |
