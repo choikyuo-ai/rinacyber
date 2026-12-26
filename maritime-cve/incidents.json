@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T01:18:27Z",
- "count": 157,
+ "updated": "2026-12-26T01:08:51Z",
+ "count": 158,
  "sources_ok": [
   {
    "name": "gCaptain",
@@ -19,7 +19,7 @@
   },
   {
    "name": "The Maritime Executive",
-   "items": 101,
+   "items": 93,
    "matched": 0
   },
   {
@@ -84,7 +84,7 @@
   },
   {
    "name": "ransomware.live",
-   "matched": 293
+   "matched": 294
   }
  ],
  "sources_failed": [],
@@ -138,6 +138,23 @@
    "origin": "rss",
    "products": [],
    "added": "2026-12-23T00:17:16Z"
+  },
+  {
+   "id": "rw-54e16bdceb5416",
+   "date": "2026-12-21",
+   "place": "CH",
+   "country": "CH",
+   "target": "port",
+   "type": "ransomware",
+   "status": "claimed",
+   "actor": "thegentlemen",
+   "title": "Romasco Group: listed on a leak site by thegentlemen",
+   "summary": "",
+   "url": "https://www.ransomware.live/id/Um9tYXNjbyBHcm91cEB0aGVnZW50bGVtZW4=",
+   "source": "ransomware.live",
+   "origin": "ransomware.live",
+   "products": [],
+   "added": "2026-12-26T01:08:51Z"
   },
   {
    "id": "rw-a1291ca25135e0",
