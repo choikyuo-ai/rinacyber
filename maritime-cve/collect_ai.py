@@ -182,8 +182,8 @@ def collect_td():
     recent.sort(key=lambda r: (r["date"], r["title"]), reverse=True)
     # 프레임워크 목록
     last_expo = max((e["date"] for e in expo), default=None)
-    alias = {"hermes": "hermes-agent", "pentestswarm": "pentest-swarm-ai"}
-    ex_now = {alias.get(e["fw"], e["fw"]): e for e in expo if e["date"] == last_expo}
+    ex_now = {e["fw"]: e for e in expo if e["date"] == last_expo}
+    ex_all = ex_now.pop("all", None)
     fws = []
     for d in sorted({n[len(root):].split("/")[1] for n in names if n.startswith(root + "frameworks/") and n.count("/") > 2}):
         title = d
@@ -215,7 +215,7 @@ def collect_td():
     return dict(repo=TD, commit=sha, commit_date=stamp, version=releases[0]["v"] if releases else None, releases=releases[:12],
                 total=total, sigma=n_sigma, sigma_by_day=dict(sorted(by_month.items())), tactics={t: tact[t] for t in TACTICS if tact.get(t)},
                 sources=dict(src.most_common(12)), levels=dict(levels), recent=recent[:12], frameworks=fws, ioc=ioc,
-                exposure=dict(date=last_expo, rows=[e for e in expo if e["date"] == last_expo]), news=news[:30])
+                exposure=dict(date=last_expo, total=ex_all["active"] if ex_all else sum(e["active"] for e in ex_now.values())), news=news[:30])
 
 
 def main():
