@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T01:08:51Z",
- "count": 158,
+ "updated": "2026-12-27T00:43:16Z",
+ "count": 157,
  "sources_ok": [
   {
    "name": "gCaptain",
@@ -19,7 +19,7 @@
   },
   {
    "name": "The Maritime Executive",
-   "items": 93,
+   "items": 73,
    "matched": 0
   },
   {
@@ -2602,23 +2602,6 @@
    "title": "Release Marine: listed on a leak site by play",
    "summary": "",
    "url": "https://www.ransomware.live/id/UmVsZWFzZSBNYXJpbmVAcGxheQ==",
-   "source": "ransomware.live",
-   "origin": "ransomware.live",
-   "products": [],
-   "added": "2026-12-23T00:14:03Z"
-  },
-  {
-   "id": "rw-fd2d41541afeb0",
-   "date": "2025-11-21",
-   "place": "IN",
-   "country": "IN",
-   "target": "ship",
-   "type": "ransomware",
-   "status": "claimed",
-   "actor": "clop",
-   "title": "FLEETSHIP.COM: listed on a leak site by clop",
-   "summary": "",
-   "url": "https://www.ransomware.live/id/RkxFRVRTSElQLkNPTUBjbG9w",
    "source": "ransomware.live",
    "origin": "ransomware.live",
    "products": [],
