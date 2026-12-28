@@ -1,15 +1,10 @@
 {
- "updated": "2026-12-27T00:43:16Z",
- "count": 157,
+ "updated": "2026-12-28T01:01:46Z",
+ "count": 158,
  "sources_ok": [
   {
    "name": "gCaptain",
    "items": 12,
-   "matched": 0
-  },
-  {
-   "name": "Splash247",
-   "items": 10,
    "matched": 0
   },
   {
@@ -19,8 +14,8 @@
   },
   {
    "name": "The Maritime Executive",
-   "items": 73,
-   "matched": 0
+   "items": 56,
+   "matched": 1
   },
   {
    "name": "Hellenic Shipping News",
@@ -58,11 +53,6 @@
    "matched": 2
   },
   {
-   "name": "Splash247 (search)",
-   "items": 10,
-   "matched": 0
-  },
-  {
    "name": "Marine Insight (search)",
    "items": 15,
    "matched": 2
@@ -71,11 +61,6 @@
    "name": "Hellenic Shipping News (search)",
    "items": 20,
    "matched": 1
-  },
-  {
-   "name": "SecurityWeek (search)",
-   "items": 10,
-   "matched": 3
   },
   {
    "name": "Industrial Cyber (search)",
@@ -87,8 +72,37 @@
    "matched": 294
   }
  ],
- "sources_failed": [],
+ "sources_failed": [
+  {
+   "name": "Splash247",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "name": "Splash247 (search)",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "name": "SecurityWeek (search)",
+   "error": "HTTP Error 504: Gateway Timeout"
+  }
+ ],
  "incidents": [
+  {
+   "id": "rss-6023c0b82b47da",
+   "date": "2026-12-27",
+   "place": "",
+   "country": "",
+   "target": "company",
+   "type": "gnss",
+   "status": "reported",
+   "title": "AIS Spoofers for Sale",
+   "summary": "",
+   "url": "https://maritime-executive.com/article/ais-spoofers-for-sale",
+   "source": "The Maritime Executive",
+   "origin": "rss",
+   "products": [],
+   "added": "2026-12-28T01:01:46Z"
+  },
   {
    "id": "rw-54d5b33aa749a8",
    "date": "2026-12-22",
@@ -142,8 +156,8 @@
   {
    "id": "rw-54e16bdceb5416",
    "date": "2026-12-21",
-   "place": "CH",
-   "country": "CH",
+   "place": "VG",
+   "country": "VG",
    "target": "port",
    "type": "ransomware",
    "status": "claimed",
