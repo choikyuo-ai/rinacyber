@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-28T01:01:46Z",
+ "updated": "2026-12-29T03:42:00Z",
  "count": 158,
  "sources_ok": [
   {
    "name": "gCaptain",
    "items": 12,
+   "matched": 0
+  },
+  {
+   "name": "Splash247",
+   "items": 10,
    "matched": 0
   },
   {
@@ -14,7 +19,7 @@
   },
   {
    "name": "The Maritime Executive",
-   "items": 56,
+   "items": 57,
    "matched": 1
   },
   {
@@ -53,6 +58,11 @@
    "matched": 2
   },
   {
+   "name": "Splash247 (search)",
+   "items": 10,
+   "matched": 0
+  },
+  {
    "name": "Marine Insight (search)",
    "items": 15,
    "matched": 2
@@ -61,6 +71,11 @@
    "name": "Hellenic Shipping News (search)",
    "items": 20,
    "matched": 1
+  },
+  {
+   "name": "SecurityWeek (search)",
+   "items": 10,
+   "matched": 3
   },
   {
    "name": "Industrial Cyber (search)",
@@ -72,20 +87,7 @@
    "matched": 294
   }
  ],
- "sources_failed": [
-  {
-   "name": "Splash247",
-   "error": "HTTP Error 403: Forbidden"
-  },
-  {
-   "name": "Splash247 (search)",
-   "error": "HTTP Error 403: Forbidden"
-  },
-  {
-   "name": "SecurityWeek (search)",
-   "error": "HTTP Error 504: Gateway Timeout"
-  }
- ],
+ "sources_failed": [],
  "incidents": [
   {
    "id": "rss-6023c0b82b47da",
