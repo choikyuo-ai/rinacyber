@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T03:42:00Z",
- "count": 158,
+ "updated": "2026-12-30T01:52:45Z",
+ "count": 157,
  "sources_ok": [
   {
    "name": "gCaptain",
@@ -19,7 +19,7 @@
   },
   {
    "name": "The Maritime Executive",
-   "items": 57,
+   "items": 67,
    "matched": 1
   },
   {
@@ -84,7 +84,7 @@
   },
   {
    "name": "ransomware.live",
-   "matched": 294
+   "matched": 291
   }
  ],
  "sources_failed": [],
@@ -2601,23 +2601,6 @@
    "title": "Morton LTC, Reed Pope Law, American Public Television, Benchmark Connector, Radtke Contrac...: listed on a leak site by akira",
    "summary": "",
    "url": "https://www.ransomware.live/id/TW9ydG9uIExUQywgUmVlZCBQb3BlIExhdywgQW1lcmljYW4gUHVibGljIFRlbGV2aXNpb24sIEJlbmNobWFyayBDb25uZWN0b3IsIFJhZHRrZSBDb250cmFjLi4uQGFraXJh",
-   "source": "ransomware.live",
-   "origin": "ransomware.live",
-   "products": [],
-   "added": "2026-12-23T00:14:03Z"
-  },
-  {
-   "id": "rw-2dd7dc54144a2d",
-   "date": "2025-11-24",
-   "place": "US",
-   "country": "US",
-   "target": "company",
-   "type": "ransomware",
-   "status": "claimed",
-   "actor": "play",
-   "title": "Release Marine: listed on a leak site by play",
-   "summary": "",
-   "url": "https://www.ransomware.live/id/UmVsZWFzZSBNYXJpbmVAcGxheQ==",
    "source": "ransomware.live",
    "origin": "ransomware.live",
    "products": [],
