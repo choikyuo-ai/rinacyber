@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T01:54:46Z",
- "count": 157,
+ "updated": "2027-01-02T01:58:59Z",
+ "count": 158,
  "sources_ok": [
   {
    "name": "gCaptain",
@@ -19,8 +19,8 @@
   },
   {
    "name": "The Maritime Executive",
-   "items": 87,
-   "matched": 1
+   "items": 77,
+   "matched": 0
   },
   {
    "name": "Hellenic Shipping News",
@@ -84,11 +84,28 @@
   },
   {
    "name": "ransomware.live",
-   "matched": 291
+   "matched": 292
   }
  ],
  "sources_failed": [],
  "incidents": [
+  {
+   "id": "rw-e544977fa23a3f",
+   "date": "2027-01-01",
+   "place": "US",
+   "country": "US",
+   "target": "port",
+   "type": "ransomware",
+   "status": "claimed",
+   "actor": "Eclipse",
+   "title": "YTI: listed on a leak site by Eclipse",
+   "summary": "",
+   "url": "https://www.ransomware.live/id/WVRJQEVjbGlwc2U=",
+   "source": "ransomware.live",
+   "origin": "ransomware.live",
+   "products": [],
+   "added": "2027-01-02T01:58:59Z"
+  },
   {
    "id": "rss-6023c0b82b47da",
    "date": "2026-12-27",
